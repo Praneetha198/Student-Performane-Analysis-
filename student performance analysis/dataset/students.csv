@@ -1,0 +1,16 @@
+student_id,name,attendance,study_hours,maths,science,english
+101,Student01,95,5,88,92,85
+102,Student02,80,3,75,78,80
+103,Student03,65,2,55,60,58
+104,Student04,90,6,95,94,91
+105,Student05,70,2,60,65,62
+106,Student06,85,4,82,80,85
+107,Student07,98,7,96,98,95
+108,Student08,75,3,68,72,70
+109,Student09,60,1,45,50,48
+110,Student10,88,5,85,89,87
+111,Student11,92,6,90,93,92
+112,Student12,78,4,72,75,74
+113,Student13,55,1,40,45,42
+114,Student14,82,4,78,82,80
+115,Student15,96,7,94,96,93

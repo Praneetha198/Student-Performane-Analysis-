@@ -1,0 +1,5 @@
+student_id,name,attendance,study_hours,maths,science,english,total_marks,average_marks,performance
+103,Student03,65,2,55,60,58,173,57.666666666666664,Average
+105,Student05,70,2,60,65,62,187,62.333333333333336,Average
+109,Student09,60,1,45,50,48,143,47.666666666666664,Needs Improvement
+113,Student13,55,1,40,45,42,127,42.333333333333336,Needs Improvement
